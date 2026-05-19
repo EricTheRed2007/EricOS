@@ -1,6 +1,6 @@
-## EricOS
+# EricOS
 ---
-# An ambitious attempt to follow in the footsteps of God's best programmer.
+## An ambitious attempt to follow in the footsteps of God's best programmer.
 
 <img src="assets/Terry.jfif">
 
